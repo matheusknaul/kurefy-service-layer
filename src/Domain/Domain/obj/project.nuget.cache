@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "dmANmDDGAKg=",
+  "success": true,
+  "projectFilePath": "/home/matheus/Projects/kurefy-service-layer/src/Domain/Domain/Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/matheus/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.3/microsoft.aspnetcore.app.ref.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
